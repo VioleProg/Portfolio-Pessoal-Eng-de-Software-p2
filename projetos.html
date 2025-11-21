@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira os projetos e trabalhos desenvolvidos por Jonathan Coutinho">
+    <title>Projetos | VioleProg - Jonathan Coutinho</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/assinatura.png">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>VioleProg</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre mim</a></li>
+                    <li><a href="projetos.html" class="active">Projetos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Meus Projetos</h1>
+                <p>Algumas coisas legais que já fiz (e ainda estou fazendo!)</p>
+            </div>
+        </section>
+
+        <section class="projects-filter">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="games">Jogos</button>
+                    <button class="filter-btn" data-filter="tools">Ferramentas</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <div class="container">
+                <div class="projects-grid">
+                    <article class="project-card" data-category="web">
+                        <div class="project-image">
+                            <a href="https://www.youtube.com/watch?v=IDZP2BCJ4ug" target="_blank" style="display: block; position: relative;">
+                                <img src="https://img.youtube.com/vi/IDZP2BCJ4ug/maxresdefault.jpg" 
+                                     alt="Web Gounbound" 
+                                     style="width: 100%; height: 200px; object-fit: cover;">
+                                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); 
+                                            background: rgba(139, 92, 246, 0.9); width: 70px; height: 70px; 
+                                            border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <i class="fab fa-youtube" style="font-size: 2rem; color: white;"></i>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="project-content">
+                            <h3>Web Gounbound</h3>
+                            <p class="project-description">
+                                Site completo inspirado no clássico GunBound! Desenvolvi todo o front-end 
+                                com design nostálgico e funcionalidades modernas. Projeto que me deu muito trabalho mas ficou show!
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML/CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Web Design</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://www.youtube.com/watch?v=IDZP2BCJ4ug" target="_blank" class="btn-link" style="margin-right: 1rem;">
+                                    <i class="fab fa-youtube"></i> Ver Vídeo
+                                </a>
+                                <a href="https://github.com/VioleProg/Gounbound" target="_blank" class="btn-link">
+                                    <i class="fab fa-github"></i> Ver no GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="tools">
+                        <div class="project-image">
+                            <img src="https://tudoprawhats.com.br/wp-content/uploads/2021/09/bot.png" 
+                                 alt="Bot de Cobrança WhatsApp" 
+                                 style="width: 100%; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="project-content">
+                            <h3>Bot de Cobrança WhatsApp</h3>
+                            <p class="project-description">
+                                Bot automatizado pra enviar cobranças via WhatsApp. Economiza tempo, 
+                                envia mensagens personalizadas e gerencia lembretes. Automação que funciona!
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">WhatsApp API</span>
+                                <span class="tag">Automação</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/VioleProg/Chat-Bot-WhatsApp" target="_blank" class="btn-link">
+                                    <i class="fab fa-github"></i> Ver no GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="games">
+                        <div class="project-image project-gallery">
+                            <div class="gallery-container">
+                                <img src="assets/bot/1.png" alt="Bot Priston Tale - Screenshot 1" class="gallery-img active">
+                                <img src="assets/bot/2.png" alt="Bot Priston Tale - Screenshot 2" class="gallery-img">
+                                <img src="assets/bot/3.png" alt="Bot Priston Tale - Screenshot 3" class="gallery-img">
+                                <img src="assets/bot/4.png" alt="Bot Priston Tale - Screenshot 4" class="gallery-img">
+                                <img src="assets/bot/5.png" alt="Bot Priston Tale - Screenshot 5" class="gallery-img">
+                                <img src="assets/bot/6.png" alt="Bot Priston Tale - Screenshot 6" class="gallery-img">
+                            </div>
+                            <button class="gallery-prev" onclick="changeSlide(this, -1)">❮</button>
+                            <button class="gallery-next" onclick="changeSlide(this, 1)">❯</button>
+                            <div class="gallery-dots"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Bot de Farm - Priston Tale Brasil</h3>
+                            <p class="project-description">
+                                Bot inteligente pra automatizar farm no Priston Tale! Fiz tudo em Python usando 
+                                detecção de cores RGB/HSV e PostMessage do Windows pra controlar teclas. Foi complexo mas funcionou perfeitamente!
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">Windows API</span>
+                                <span class="tag">Automação</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://drive.google.com/drive/folders/11ZmfjSbRSOLWaL_VxATYf5i7hNtFPorD?usp=sharing" 
+                                   target="_blank" class="btn-link">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="more-projects">
+            <div class="container">
+                <h2 class="section-title">Quer ver mais?</h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;">
+                    Esses são só alguns dos projetos que já desenvolvi. Tem muito mais no meu GitHub!
+                </p>
+                <div style="text-align: center;">
+                    <a href="https://github.com/VioleProg" target="_blank" class="btn btn-primary" style="font-size: 1.2rem;">
+                        <i class="fab fa-github"></i> Ver Todos os Projetos no GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container">
+                <h2 class="section-title">Algumas estatísticas</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">9+</div>
+                        <div class="stat-label">Anos Programando</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Projetos no GitHub</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Bots & Automações</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Café Consumido</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/assinatura.png" alt="Logo VioleProg">
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="projetos.html">Projetos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/jonathan-programmer/" target="_blank" title="LinkedIn">LinkedIn</a>
+                        <a href="https://github.com/VioleProg" target="_blank" title="GitHub">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VioleProg - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

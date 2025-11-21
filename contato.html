@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com Jonathan Coutinho - VioleProg">
+    <title>Contato | VioleProg - Jonathan Coutinho</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/assinatura.png">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>VioleProg</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre mim</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Vamos conversar?</h1>
+                <p>Manda uma mensagem, respondo rapidinho!</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Bora bater um papo!</h2>
+                        <p>
+                            Procurando alguém pra desenvolver seu projeto? Tem uma ideia massa 
+                            e quer discutir? Ou só quer trocar uma ideia sobre programação?
+                        </p>
+                        <p>
+                            Pode mandar mensagem sem medo! Respondo todo mundo e adoro conhecer 
+                            projetos novos e gente da área.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:violeprog@example.com">violeprog@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                                <div class="contact-text">
+                                    <h4>LinkedIn</h4>
+                                    <a href="#" target="_blank">linkedin.com/in/jonathan-programmer</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fab fa-github"></i></div>
+                                <div class="contact-text">
+                                    <h4>GitHub</h4>
+                                    <a href="#" target="_blank">github.com/VioleProg</a>
+                                </div>
+                            </div>
+
+                       
+
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fab fa-discord"></i></div>
+                                <div class="contact-text">
+                                    <h4>Discord</h4>
+                                    <p>VioleProg</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="availability">
+                            <h3>Disponibilidade</h3>
+                            <p>
+                                <i class="fas fa-check-circle"></i> Aceitando projetos freelance<br>
+                                <i class="fas fa-check-circle"></i> Aberto pra colaborações<br>
+                                <i class="fas fa-check-circle"></i> Mentorias e consultorias também!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h2>Mande uma mensagem</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Nome Completo *</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required 
+                                    placeholder="Seu nome completo"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required 
+                                    placeholder="seu.email@exemplo.com"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Telefone</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    placeholder="(00) 00000-0000"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Assunto *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Selecione um assunto</option>
+                                    <option value="projeto">Novo Projeto</option>
+                                    <option value="freelance">Trabalho Freelance</option>
+                                    <option value="consultoria">Consultoria</option>
+                                    <option value="parceria">Parceria</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Mensagem *</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    rows="6" 
+                                    required 
+                                    placeholder="Descreva seu projeto ou dúvida..."
+                                ></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter" id="newsletter">
+                                    Quero receber novidades e atualizações
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                            </button>
+
+                            <p class="form-note">
+                                * Campos obrigatórios. Seus dados são seguros, prometo!
+                            </p>
+                        </form>
+
+                        <div class="form-success" id="formSuccess">
+                            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+                            <h3>Mensagem Enviada!</h3>
+                            <p>Valeu! Já recebi e vou te responder em breve</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Dúvidas?</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>Quanto tempo leva pra responder?</h3>
+                        <p>
+                            Geralmente respondo em 24-48h. Se for urgente, me chama no LinkedIn 
+                            que eu vejo mais rápido!
+                        </p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Aceita projetos freelance?</h3>
+                        <p>
+                            Com certeza! Principalmente se for algo envolvendo jogos ou automação. 
+                            Adoro esse tipo de desafio.
+                        </p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Qual seu horário de trabalho?</h3>
+                        <p>
+                            Trabalho em horário flexível. Programo melhor à noite, mas dá pra 
+                            adaptar ao fuso do cliente sem problemas.
+                        </p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Faz consultoria?</h3>
+                        <p>
+                            Sim! Principalmente em game dev, automação e arquitetura de software. 
+                            Bora trocar uma ideia!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2>Pronto pra começar?</h2>
+                <p>Vamos transformar sua ideia em realidade!</p>
+                <a href="#contactForm" class="btn btn-primary">Manda Mensagem</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/assinatura.png" alt="Logo VioleProg">
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="projetos.html">Projetos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/jonathan-programmer/" target="_blank" title="LinkedIn">LinkedIn</a>
+                        <a href="https://github.com/VioleProg" target="_blank" title="GitHub">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VioleProg - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
